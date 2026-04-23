@@ -1,14 +1,13 @@
 <h1 align="center">Hi 👋, I'm Utan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;IT+Student;Backend+Developer;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;IT+Student;Game+Developer;Always+Learning+New+Things" />
 </p>
 
 ---
 
-## 🏫 Education
 <p align="center">
-  <img src="" height="120"/>
+  <img src="HCMUS.png" height="120"/>
 </p>
 
 <p align="center">
@@ -20,8 +19,8 @@
 
 ## 🚀 About Me
 - 🎓 IT Student  
-- 💻 Interested in Web Development & Backend  
-- 📚 Currently learning: NodeJS, Firebase  
+- 💻 Interested in Game Development & Security 
+- 📚 Currently learning: Unity, Firebase
 - ⚡ Goal: Become Fullstack Developer  
 
 ---
